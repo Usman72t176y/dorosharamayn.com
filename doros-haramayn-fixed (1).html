@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دروس الحرمين</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}:root{--green-deep:#0d2818;--green-mid:#1a4a2e;--gold:#c9a84c;--gold-light:#e8c97a;--gold-pale:#f5e9c8;--cream:#faf6ed;--text-dark:#1a1209;--text-mid:#4a3520;--text-muted:#7a6548;--card-bg:#fffef8;--card-border:rgba(201,168,76,.25);--shadow:0 2px 16px rgba(13,40,24,.10);--maroon:#7a2535}body{font-family:'Noto Naskh Arabic','Amiri',serif;background:var(--cream);color:var(--text-dark);min-height:100vh}header{background:var(--green-deep);position:relative;overflow:hidden}header::before{content:'';position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cpath d='M30 0 L60 30 L30 60 L0 30 Z' fill='none' stroke='rgba(201,168,76,.08)' stroke-width='1'/%3E%3C/svg%3E");background-size:60px 60px}.header-inner{position:relative;max-width:1000px;margin:0 auto;padding:32px 24px 24px;text-align:center}.site-logo{font-family:'Amiri',serif;font-size:clamp(26px,5vw,44px);color:var(--gold-light);line-height:1.2;margin-bottom:6px}.site-sub-ar{font-family:'Noto Naskh Arabic',serif;font-size:clamp(12px,2vw,15px);color:rgba(232,201,122,.65);margin-bottom:2px}.site-sub-en{font-size:11px;color:rgba(232,201,122,.35);letter-spacing:.14em;font-family:serif;text-transform:uppercase}.header-divider{width:90px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:12px auto 0}.filter-bar{background:var(--green-mid);border-bottom:2px solid rgba(201,168,76,.2);position:sticky;top:0;z-index:200}.filter-bar-inner{max-width:1000px;margin:0 auto;padding:12px 18px;display:flex;gap:9px;align-items:center;flex-wrap:wrap;flex-direction:row-reverse}.filter-label{font-family:'Noto Naskh Arabic',serif;font-size:12px;color:rgba(232,201,122,.4);margin-left:auto}.filter-pill{display:inline-flex;align-items:center;gap:6px;padding:9px 17px;background:rgba(122,37,53,.3);border:1.5px solid rgba(192,64,96,.35);border-radius:999px;color:var(--gold-pale);font-family:'Noto Naskh Arabic',serif;font-size:14px;cursor:pointer;transition:all .2s;white-space:nowrap;user-select:none}.filter-pill:hover{background:rgba(122,37,53,.5);border-color:rgba(201,168,76,.5);color:var(--gold-light)}.filter-pill.has-value{background:var(--maroon);border-color:var(--gold);color:var(--gold-light)}.pill-icon{font-size:14px}.pill-value{font-family:'Noto Naskh Arabic',serif;font-size:12px;background:rgba(201,168,76,.2);border-radius:999px;padding:1px 8px;max-width:110px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pill-x{font-size:12px;opacity:.6;line-height:1;padding:0 2px;cursor:pointer}.pill-x:hover{opacity:1}.reset-all{padding:6px 13px;background:none;border:1px solid rgba(201,168,76,.2);border-radius:999px;color:rgba(232,201,122,.4);font-family:'Noto Naskh Arabic',serif;font-size:12px;cursor:pointer;transition:all .2s}.reset-all:hover{border-color:rgba(201,168,76,.5);color:var(--gold-light)}.picker-panel{position:fixed;inset:0;z-index:500;background:rgba(10,30,18,.97);display:none;flex-direction:column;overflow-y:auto;animation:panelIn .24s cubic-bezier(.22,1,.36,1)}.picker-panel.open{display:flex}@keyframes panelIn{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}.picker-header{display:flex;align-items:center;justify-content:space-between;padding:18px 22px;border-bottom:1px solid rgba(201,168,76,.15);position:sticky;top:0;background:rgba(10,30,18,.99);z-index:10;flex-shrink:0}.picker-title{font-family:'Amiri',serif;font-size:18px;color:var(--gold-light)}.picker-close{width:34px;height:34px;border-radius:50%;border:1px solid rgba(201,168,76,.25);background:none;color:var(--gold-light);font-size:18px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .2s}.picker-close:hover{background:rgba(201,168,76,.15)}.picker-search{padding:14px 22px;border-bottom:1px solid rgba(201,168,76,.1);flex-shrink:0}.picker-search input{width:100%;padding:10px 14px;background:rgba(255,255,255,.05);border:1px solid rgba(201,168,76,.2);border-radius:8px;color:var(--gold-pale);font-family:'Noto Naskh Arabic',serif;font-size:14px;outline:none;direction:rtl}.picker-search input::placeholder{color:rgba(232,201,122,.3)}.picker-search input:focus{border-color:rgba(201,168,76,.45)}.picker-list{padding:10px 14px;display:flex;flex-direction:column;gap:3px;flex:1}.picker-item{display:flex;align-items:center;gap:12px;padding:13px 14px;border-radius:10px;border:1px solid transparent;cursor:pointer;transition:all .15s;flex-direction:row-reverse}.picker-item:hover{background:rgba(201,168,76,.07)}.picker-item.selected{background:rgba(122,37,53,.35);border-color:rgba(201,168,76,.25)}.picker-check{width:20px;height:20px;border-radius:50%;border:1.5px solid rgba(201,168,76,.3);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:11px;color:var(--gold-light);transition:all .15s}.picker-item.selected .picker-check{background:var(--maroon);border-color:var(--gold)}.picker-item-label{flex:1;font-family:'Noto Naskh Arabic',serif;font-size:15px;color:var(--gold-pale);direction:rtl;text-align:right}.picker-item-count{font-family:'Noto Naskh Arabic',serif;font-size:12px;color:rgba(232,201,122,.4);padding:2px 8px;background:rgba(255,255,255,.05);border-radius:999px}.day-grid{padding:20px 22px;display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}.day-tile{padding:16px 10px;border-radius:12px;border:1.5px solid rgba(201,168,76,.18);background:rgba(255,255,255,.03);cursor:pointer;text-align:center;transition:all .18s}.day-tile:hover{background:rgba(201,168,76,.08);border-color:rgba(201,168,76,.35)}.day-tile.selected{background:rgba(122,37,53,.45);border-color:var(--gold)}.day-ar{font-family:'Amiri',serif;font-size:20px;color:var(--gold-pale);display:block;margin-bottom:6px}.day-count{font-family:'Noto Naskh Arabic',serif;font-size:12px;color:rgba(232,201,122,.4);margin-top:5px;display:block}.day-tile.selected .day-ar{color:var(--gold-light)}.day-tile.selected .day-count{color:rgba(232,201,122,.6)}.topic-grid{padding:20px 22px;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}.topic-tile{padding:16px 14px;border-radius:12px;border:1.5px solid rgba(201,168,76,.18);background:rgba(255,255,255,.03);cursor:pointer;text-align:center;transition:all .18s}.topic-tile:hover{background:rgba(201,168,76,.08);border-color:rgba(201,168,76,.35)}.topic-tile.selected{background:rgba(122,37,53,.45);border-color:var(--gold)}.topic-icon{font-size:24px;display:block;margin-bottom:7px}.topic-ar{font-family:'Amiri',serif;font-size:16px;color:var(--gold-light);display:block}.topic-count{font-family:'Noto Naskh Arabic',serif;font-size:12px;color:rgba(232,201,122,.4);margin-top:4px;display:block}main{max-width:1000px;margin:0 auto;padding:24px 20px 60px}.results-info{display:flex;align-items:center;gap:10px;margin-bottom:20px;flex-wrap:wrap;direction:rtl}.results-title{font-family:'Amiri',serif;font-size:20px;color:var(--green-mid)}.results-badge{padding:3px 12px;background:var(--green-mid);color:var(--gold-pale);border-radius:999px;font-family:'Noto Naskh Arabic',serif;font-size:12px}.cards-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}.card{background:var(--card-bg);border:1px solid var(--card-border);border-radius:12px;padding:18px 20px;box-shadow:var(--shadow);transition:transform .15s,box-shadow .15s;position:relative;overflow:hidden;animation:fadeUp .22s ease both;direction:rtl}@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}.card::before{content:'';position:absolute;top:0;right:0;width:4px;height:100%;background:linear-gradient(to bottom,var(--gold),transparent);border-radius:12px 0 0 12px}.card:hover{transform:translateY(-2px);box-shadow:0 6px 24px rgba(13,40,24,.15)}.scholar-name{font-family:'Amiri',serif;font-size:17px;font-weight:700;color:var(--green-deep);margin-bottom:10px;line-height:1.4}.lessons-list{list-style:none;margin-bottom:10px}.lesson-item{padding:8px 0;border-bottom:1px solid rgba(201,168,76,.12)}.lesson-item:last-child{border-bottom:none}.lesson-books{margin-bottom:5px}.lesson-books li{font-size:13px;color:var(--text-mid);display:flex;align-items:flex-start;gap:7px;line-height:1.6;margin-bottom:2px}.book-dot{width:6px;height:6px;border-radius:50%;background:var(--gold);flex-shrink:0;margin-top:6px}.lesson-meta{display:flex;flex-wrap:wrap;gap:5px;margin-top:5px}.badge{display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:999px;font-size:12px;line-height:1.4}.badge-time{background:rgba(13,40,24,.07);color:var(--text-mid)}.badge-loc{background:rgba(201,168,76,.1);color:var(--text-muted)}.badge-day{background:rgba(122,37,53,.12);color:var(--maroon);font-family:'Noto Naskh Arabic',serif;font-size:11px}.empty{text-align:center;padding:70px 20px;color:var(--text-muted)}.empty-icon{font-size:44px;display:block;margin-bottom:14px}.empty-text{font-family:'Amiri',serif;font-size:18px}footer{text-align:center;padding:22px;background:var(--green-deep);color:rgba(232,201,122,.4);font-family:'Noto Naskh Arabic',serif;font-size:12px}footer a{color:rgba(232,201,122,.6);text-decoration:none}@media(max-width:600px){.cards-grid{grid-template-columns:1fr}.day-grid{grid-template-columns:repeat(3,1fr)}.topic-grid{grid-template-columns:repeat(2,1fr)}.filter-bar-inner{gap:7px;padding:11px 13px}.filter-pill{padding:8px 13px;font-size:13px}}</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="site-logo">دُروس الحَرَمَين</div>
+    <div class="site-sub-ar">المسجد النبوي الشريف · المدينة المنورة</div>
+    <div class="site-sub-en">Doros al-Haramayn · Madinah al-Munawwarah</div>
+    <div class="header-divider"></div>
+  </div>
+</header>
+
+<div class="filter-bar">
+  <div class="filter-bar-inner">
+    <span class="filter-label">تصفية حسب</span>
+
+    <button class="filter-pill" id="pillTopic" onclick="openPicker('topic')">
+      <span class="pill-icon">📚</span>
+      <span id="topicLabel">الموضوع</span>
+      <span id="topicX" class="pill-x" style="display:none" onclick="clearFilter(event,'topic')">✕</span>
+    </button>
+
+    <button class="filter-pill" id="pillSheikh" onclick="openPicker('sheikh')">
+      <span class="pill-icon">🎓</span>
+      <span id="sheikhLabel">الشيخ</span>
+      <span id="sheikhX" class="pill-x" style="display:none" onclick="clearFilter(event,'sheikh')">✕</span>
+    </button>
+
+    <button class="filter-pill" id="pillDay" onclick="openPicker('day')">
+      <span class="pill-icon">📅</span>
+      <span id="dayLabel">اليوم</span>
+      <span id="dayX" class="pill-x" style="display:none" onclick="clearFilter(event,'day')">✕</span>
+    </button>
+
+    <button class="reset-all" onclick="resetAll()">إعادة تعيين</button>
+  </div>
+</div>
+
+<!-- Picker Panel -->
+<div class="picker-panel" id="pickerPanel">
+  <div class="picker-header">
+    <span class="picker-title" id="pickerTitle">اختر</span>
+    <button class="picker-close" onclick="closePanel()">✕</button>
+  </div>
+  <div class="picker-search" id="pickerSearchWrap">
+    <input type="text" id="pickerSearchInput" placeholder="ابحث عن الشيخ…" oninput="filterPickerList()" />
+  </div>
+  <div id="pickerBody"></div>
+</div>
+
+<main id="mainContent"></main>
+
+<footer>
+  دروس الحرمين &nbsp;·&nbsp; <a href="https://t.me/learninmedina" target="_blank">t.me/learninmedina</a>
+  &nbsp;·&nbsp; المسجد النبوي الشريف، المدينة المنورة
+</footer>
+
+<script>const L=["التوسعة الشمالية — يمين الداخل من باب الملك فهد (٢١)", "التوسعة السعودية الأولى — بين الحصوتين", "التوسعة الشمالية — يمين باب عمر بن الخطاب", "التوسعة السعودية الأولى — بين باب عمر وباب عثمان", "التوسعة الغربية — يمين الداخل من باب قباء (٥)", "التوسعة الغربية — أمام الداخل من باب (١١)", "التوسعة الغربية — يسار الداخل من باب (٤)", "التوسعة الشرقية — أمام الداخل من باب (٣٧)", "التوسعة الغربية — يمين الداخل من باب (٨)", "الحصوة الثانية — أمام باب عمر بن الخطاب", "الحصوة الثانية — أمام باب عثمان", "التوسعة الغربية — أمام الداخل من باب قباء (٥)"];
+const T=["بعد المغرب", "بعد العصر", "بعد الفجر", "بعد المغرب والعشاء", "بعد العشاء"];
+const DAYS = ['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
+const TOPICS = [
+{ id:'aqeedah', ar:'العقيدة',      icon:'🌙', kw:['عقيدة','توحيد','واسطية','تدمرية','أسماء','صفات','تنبيهات','شجرة الإيمان'] },
+{ id:'tafsir',  ar:'التفسير',     icon:'📖', kw:['تفسير','جزء عم','قرآن','الإتقان','علوم القرآن'] },
+{ id:'hadith',  ar:'الحديث',      icon:'📜', kw:['صحيح','بلوغ','أربعين','عمدة الأحكام','نيل','جامع','محرر','فضائل','أدب المفرد','منتقى'] },
+{ id:'fiqh',    ar:'الفقه',       icon:'⚖️', kw:['فقه','زاد','شرح الممتع','بداية المجتهد','فرائض','أصول','سلم الوصول'] },
+{ id:'uloom',   ar:'علوم الحديث', icon:'🔬', kw:['نكت','ابن صلاح'] },
+];
+const scholars = [
+{ scholar:'د. أنيس بن أحمد طاهر', classes:[
+{ books:['النكت على كتاب ابن صلاح'], days:[2], time:T[0], location:L[0] },
+{ books:['فضائل الصحابة','الأدب المفرد'], days:[4], time:T[0], location:L[0] }
+]},
+{ scholar:'د. أحمد بن علي السديس', classes:[
+{ books:['توضيح والبيان لشجرة الإيمان للسعدي'], days:[0], time:T[1], location:L[1] },
+{ books:['تفسير السعدي'], days:[2], time:T[0], location:L[2] }
+]},
+{ scholar:'إبراهيم بن إبراهيم التركي', classes:[
+{ books:['شرح عمدة الأحكام للشيخ صالح الفوزان'], days:[5], time:T[2], location:L[2] },
+{ books:['كتاب التوحيد'], days:[6], time:T[2], location:L[2] }
+]},
+{ scholar:'د. صالح بن عبدالله العبود', classes:[
+{ books:['شرح العقيدة الواسطية لمحمد بن إبراهيم'], days:[0,1,2,3], time:T[0], location:L[3] }
+]},
+{ scholar:'د. سعود بن عبدالعزيز الخلف', classes:[
+{ books:['سلم الوصول إلى علم الأصول لحافظ الحكمي'], days:[3,4], time:T[0], location:L[2] }
+]},
+{ scholar:'د. عبدالله بن محمد الأمين', classes:[
+{ books:['تفسير البغوي'], days:[0,1,2], time:T[0], location:L[4] }
+]},
+{ scholar:'د. عبدالعزيز بن صالح العبيد', classes:[
+{ books:['تفسير السعدي'], days:[3], time:T[3], location:L[5] }
+]},
+{ scholar:'د. عبدالعزيز بن راجي الصاعدي', classes:[
+{ books:['المحرر لابن عبدالهادي'], days:[1,2], time:T[0], location:L[6] }
+]},
+{ scholar:'د. عبدالله بن عبدالرحمن البعيجان', classes:[
+{ books:['تفسير جزء عم','الأربعين النووية'], days:[3], time:T[0], location:L[1] }
+]},
+{ scholar:'د. علي بن عبدالعزيز السديس', classes:[
+{ books:['شرح الممتع على زاد المستقنع لابن عثيمين'], days:[2], time:T[0], location:L[1] }
+]},
+{ scholar:'د. علي بن عبدالعزيز الحذيفي', classes:[
+{ books:['نيل الأوطار من منتقى الأخبار'], days:[1], time:T[0], location:L[1] }
+]},
+{ scholar:'د. عبدالمحسن بن محمد القاسم', classes:[
+{ books:['زاد المستقنع','بلوغ المرام','كتاب التوحيد','قواعد الأسماء والصفات'], days:[0,1,2,3,4], time:T[4], location:L[7] }
+]},
+{ scholar:'د. محمد بن سيدي الأمين', classes:[
+{ books:['الإتقان في علوم القرآن للسيوطي'], days:[3], time:T[0], location:L[6] }
+]},
+{ scholar:'د. محمد سعد بن أحمد اليوبي', classes:[
+{ books:['بداية المجتهد'], days:[0], time:T[0], location:L[2] },
+{ books:['عمدة الأحكام'], days:[1], time:T[0], location:L[2] }
+]},
+{ scholar:'د. مسعود بن بشير المحمدي', classes:[
+{ books:['صحيح مسلم'], days:[0,1,2,3], time:T[0], location:L[8] }
+]},
+{ scholar:'د. علي بن غازي التويجري', classes:[
+{ books:['تفسير ابن كثير'], days:[1,2], time:T[0], location:L[9] },
+{ books:['الأدب المفرد'], days:[3], time:T[0], location:L[9] },
+{ books:['بلوغ المرام'], days:[1,2,3], time:T[4], location:L[4] }
+]},
+{ scholar:'د. عبداللطيف بن شلوه الشاماني', classes:[
+{ books:['تفسير السعدي'], days:[2,3,4], time:T[0], location:L[10] }
+]},
+{ scholar:'أ.د. عبدالرزاق بن عبدالمحسن البدر', classes:[
+{ books:['تفسير السعدي'], days:[0,1,2,3,4,5], time:T[2], location:L[11] },
+{ books:['التنبيهات السنية على العقيدة الواسطية'], days:[0,1,2,3,4], time:T[0], location:L[11] }
+]},
+{ scholar:'د. علي بن فهد أبا بطين', classes:[
+{ books:['صحيح مسلم'], days:[1], time:T[1], location:L[1] },
+{ books:['جامع الإمام الترمذي'], days:[4,5,6], time:T[0], location:L[1] }
+]},
+{ scholar:'د. صالح بن سعد السحيمي', classes:[
+{ books:['تقريب التدمرية لابن عثيمين'], days:[0,1,2], time:T[0], location:L[1] }
+]},
+{ scholar:'د. بدر بن ناصر البدر', classes:[
+{ books:['مقدمة تفسير الطبري','تلخيص فقه الفرائض لابن عثيمين'], days:[6,0,1], time:T[0], location:L[10] }
+]}
+];
+const allSessions = [];
+scholars.forEach(s => s.classes.forEach(cls =>
+cls.days.forEach(d => allSessions.push({ scholar:s.scholar, books:cls.books, time:cls.time, location:cls.location, day:d }))
+));
+let activeFilters = { topic:null, sheikh:null, day:null };
+let currentPickerType = null;
+function getTopicForBooks(books) {
+const combined = books.join(' ');
+for (const t of TOPICS) {
+if (t.kw.some(k => combined.includes(k))) return t.id;
+}
+return null;
+}
+function getAvailableDays() {
+const counts = {};
+allSessions.forEach(s => { counts[s.day] = (counts[s.day]||0)+1; });
+return [0,1,2,3,4,5,6].filter(d => counts[d]).map(d => ({ day:d, count:counts[d] }));
+}
+function getFiltered() {
+return allSessions.filter(s => {
+if (activeFilters.day    !== null && s.day     !== activeFilters.day)    return false;
+if (activeFilters.sheikh !== null && s.scholar !== activeFilters.sheikh) return false;
+if (activeFilters.topic  !== null && getTopicForBooks(s.books) !== activeFilters.topic) return false;
+return true;
+});
+}
+const timeOrder={};T.forEach((t,i)=>timeOrder[t]=i);
+function render() {
+const filtered = getFiltered();
+const scholarMap = {};
+filtered.forEach(s => {
+if (!scholarMap[s.scholar]) scholarMap[s.scholar] = {};
+const classKey = s.books.join('|') + '||' + s.time + '||' + s.location;
+if (!scholarMap[s.scholar][classKey]) {
+scholarMap[s.scholar][classKey] = { books:s.books, time:s.time, location:s.location, days:[] };
+}
+if (!scholarMap[s.scholar][classKey].days.includes(s.day)) {
+scholarMap[s.scholar][classKey].days.push(s.day);
+}
+});
+const scholarNames = Object.keys(scholarMap).sort((a,b) => a.localeCompare(b,'ar'));
+let titleParts = [];
+if (activeFilters.day    !== null) titleParts.push(DAYS[activeFilters.day]);
+if (activeFilters.sheikh !== null) titleParts.push(activeFilters.sheikh);
+if (activeFilters.topic  !== null) { const t=TOPICS.find(x=>x.id===activeFilters.topic); if(t) titleParts.push(t.ar); }
+const titleText = titleParts.length ? titleParts.join(' · ') : 'جميع الدروس';
+let html = `<div class="results-info">
+<div class="results-title">${titleText}</div>
+<span class="results-badge">${scholarNames.length} شيخ</span>
+</div>`;
+if (!scholarNames.length) {
+html += `<div class="empty"><span class="empty-icon">🔍</span><span class="empty-text">لا توجد نتائج لهذه التصفية</span></div>`;
+} else {
+html += '<div class="cards-grid">';
+scholarNames.forEach(name => {
+const lessons = Object.values(scholarMap[name]);
+lessons.sort((a,b) => (timeOrder[a.time]??5)-(timeOrder[b.time]??5));
+let lessonsHtml = '';
+lessons.forEach(lesson => {
+const booksHtml = lesson.books.map(b=>`<li><span class="book-dot"></span>${b}</li>`).join('');
+const daysHtml = lesson.days.sort((a,b)=>a-b).map(d=>`<span class="badge badge-day">${DAYS[d]}</span>`).join('');
+lessonsHtml += `<li class="lesson-item">
+<ul class="lesson-books">${booksHtml}</ul>
+<div class="lesson-meta">
+${daysHtml}
+<span class="badge badge-time">🕌 ${lesson.time}</span>
+<span class="badge badge-loc">📍 ${lesson.location}</span>
+</div>
+</li>`;
+});
+html += `<article class="card">
+<div class="scholar-name">${name}</div>
+<ul class="lessons-list">${lessonsHtml}</ul>
+</article>`;
+});
+html += '</div>';
+}
+document.getElementById('mainContent').innerHTML = html;
+}
+function openPicker(type) {
+currentPickerType = type;
+const sw = document.getElementById('pickerSearchWrap');
+const si = document.getElementById('pickerSearchInput');
+const title = document.getElementById('pickerTitle');
+const body  = document.getElementById('pickerBody');
+si.value = '';
+if (type === 'day') {
+title.textContent = 'اختر اليوم';
+sw.style.display = 'none';
+body.innerHTML = buildDayGrid();
+} else if (type === 'topic') {
+title.textContent = 'اختر الموضوع';
+sw.style.display = 'none';
+body.innerHTML = buildTopicGrid();
+} else {
+title.textContent = 'اختر الشيخ';
+sw.style.display = '';
+body.innerHTML = buildSheikhList('');
+attachSheikhListeners(body);
+}
+document.getElementById('pickerPanel').classList.add('open');
+document.body.style.overflow = 'hidden';
+}
+function closePanel() {
+document.getElementById('pickerPanel').classList.remove('open');
+document.body.style.overflow = '';
+currentPickerType = null;
+}
+function filterPickerList() {
+if (currentPickerType === 'sheikh') {
+const body = document.getElementById('pickerBody');
+const q = document.getElementById('pickerSearchInput').value;
+body.innerHTML = buildSheikhList(q);
+attachSheikhListeners(body);
+}
+}
+function attachSheikhListeners(container) {
+container.querySelectorAll('.picker-item').forEach(item => {
+const label = item.querySelector('.picker-item-label');
+if (label) {
+item.addEventListener('click', () => selectFilter('sheikh', label.textContent));
+}
+});
+}
+function buildDayGrid() {
+const available = getAvailableDays();
+return '<div class="day-grid">' + available.map(({day,count}) => {
+const sel = activeFilters.day === day ? 'selected' : '';
+return `<div class="day-tile ${sel}" onclick="selectFilter('day',${day})">
+<span class="day-ar">${DAYS[day]}</span>
+<span class="day-count">${count} درس</span>
+</div>`;
+}).join('') + '</div>';
+}
+function buildTopicGrid() {
+return '<div class="topic-grid">' + TOPICS.map(t => {
+const count = scholars.filter(s => s.classes.some(c => getTopicForBooks(c.books) === t.id)).length;
+if (!count) return '';
+const sel = activeFilters.topic === t.id ? 'selected' : '';
+return `<div class="topic-tile ${sel}" onclick="selectFilter('topic','${t.id}')">
+<span class="topic-icon">${t.icon}</span>
+<span class="topic-ar">${t.ar}</span>
+<span class="topic-count">${count} شيخ</span>
+</div>`;
+}).join('') + '</div>';
+}
+function buildSheikhList(query) {
+const q = query.trim();
+const map = {};
+scholars.forEach(s => { map[s.scholar] = s.classes.reduce((acc,c) => acc + c.days.length, 0); });
+let entries = Object.entries(map).sort((a,b) => a[0].localeCompare(b[0], 'ar'));
+if (q) entries = entries.filter(([n]) => n.includes(q));
+const container = document.createElement('div');
+container.className = 'picker-list';
+entries.forEach(([name,count]) => {
+const sel = activeFilters.sheikh === name;
+const item = document.createElement('div');
+item.className = 'picker-item' + (sel ? ' selected' : '');
+item.innerHTML = `<div class="picker-check">${sel?'✓':''}</div><div class="picker-item-label">${name}</div><div class="picker-item-count">${count}</div>`;
+item.addEventListener('click', () => selectFilter('sheikh', name));
+container.appendChild(item);
+});
+return container.outerHTML;
+}
+function selectFilter(type, value) {
+activeFilters[type] = (activeFilters[type] === value) ? null : value;
+updatePills();
+closePanel();
+render();
+}
+function clearFilter(e, type) {
+e.stopPropagation();
+activeFilters[type] = null;
+updatePills();
+render();
+}
+function resetAll() {
+activeFilters = { topic:null, sheikh:null, day:null };
+updatePills();
+render();
+}
+function updatePills() {
+const tp = document.getElementById('pillTopic');
+const tl = document.getElementById('topicLabel');
+const tx = document.getElementById('topicX');
+if (activeFilters.topic) {
+const t = TOPICS.find(x=>x.id===activeFilters.topic);
+tl.innerHTML = `${t.icon} <span class="pill-value">${t.ar}</span>`;
+tx.style.display=''; tp.classList.add('has-value');
+} else {
+tl.innerHTML='الموضوع'; tx.style.display='none'; tp.classList.remove('has-value');
+}
+const sp = document.getElementById('pillSheikh');
+const sl = document.getElementById('sheikhLabel');
+const sx = document.getElementById('sheikhX');
+if (activeFilters.sheikh) {
+const short = activeFilters.sheikh.replace(/^[أا]\.?د\.\s*/,'').split(' ').slice(0,3).join(' ');
+sl.innerHTML = `🎓 <span class="pill-value">${short}</span>`;
+sx.style.display=''; sp.classList.add('has-value');
+} else {
+sl.innerHTML='الشيخ'; sx.style.display='none'; sp.classList.remove('has-value');
+}
+const dp = document.getElementById('pillDay');
+const dl = document.getElementById('dayLabel');
+const dx = document.getElementById('dayX');
+if (activeFilters.day !== null) {
+dl.innerHTML = `📅 <span class="pill-value">${DAYS[activeFilters.day]}</span>`;
+dx.style.display=''; dp.classList.add('has-value');
+} else {
+dl.innerHTML='اليوم'; dx.style.display='none'; dp.classList.remove('has-value');
+}
+}
+document.getElementById('pickerPanel').addEventListener('click', e => {
+if (e.target === document.getElementById('pickerPanel')) closePanel();
+});
+render();</script>
+</body>
+</html>
